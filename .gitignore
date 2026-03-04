@@ -1,0 +1,15 @@
+# Node
+client/node_modules/
+client/dist/
+
+# .NET build artifacts
+server/bin/
+server/obj/
+
+# IDE/OS
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
