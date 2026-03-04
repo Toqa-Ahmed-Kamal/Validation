@@ -40,13 +40,6 @@ Client تعمل على: `http://localhost:5173`
 - الصفحة ستطلب `GET /api/auth/me` مع `credentials: include`
 - إذا كل شيء مضبوط سترى بيانات حساب Windows الحالي.
 
-## ملاحظات مهمة
-- الأفضل استخدام متصفح Edge أو Chrome داخل بيئة Domain.
-- في بعض البيئات تحتاج إعدادات Intranet zone / policies لتفعيل Integrated Windows Auth.
-- عند النشر خلف IIS، فعّل:
-  - **Windows Authentication = Enabled**
-  - **Anonymous Authentication = Disabled**
-
 ## ملفات تم تعديلها
 - `server/Program.cs`
 - `client/src/App.jsx`
